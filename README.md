@@ -1,4 +1,4 @@
-# Heimdall 🛡️
+# Heimdall 
 
 > **Intelligent driver drowsiness awareness powered by smartphone cameras, machine learning, and World ID.**
 
@@ -8,14 +8,14 @@ Heimdall is an experimental, mobile-first application designed to monitor driver
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 - **Sybil-Resistant Driver Profiles**: Driver identities and lifelong safe-driving metrics are cryptographically secured using **World ID** zero-knowledge wallet authentication.
 - **Mobile First Mini App**: Fully responsive, glassmorphic Next.js interface designed explicitly to run inside the native **World App** via the MiniKit SDK.
 - **Real-Time Camera Integration**: HTML5 WebRTC-based facial tracking visualization directly out of the smartphone browser.
 - **Admin Dashboard**: Live Vite & React dashboard for visualizing fleet sessions, user details, and overall risk factors in real time.
 
-## 🧰 World Mini App — Tech Stack
+## World Mini App — Tech Stack
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
@@ -29,7 +29,7 @@ Heimdall is an experimental, mobile-first application designed to monitor driver
 | **Data Store** | JSON flat-file (`data/store.json`) | Lightweight persistence for users, sessions, and trip metrics |
 | **Tunnel / Dev** | ngrok | HTTPS tunnel for World App ↔ localhost communication |
 
-## 🏗️ Project Architecture & Structure
+## Project Architecture & Structure
 
 Heimdall adopts a monorepo setup ensuring shared logic and seamless scaling. The overarching structure is as follows:
 
@@ -44,7 +44,7 @@ Heimdall adopts a monorepo setup ensuring shared logic and seamless scaling. The
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 To spin up the modern Heimdall World Mini App locally and test it natively on your physical phone:
 
@@ -79,6 +79,3 @@ npm run dev
 5. Go to Settings -> Developer -> Scan the QR Code from the Developer Portal to instantly side-load the Mini App.
 6. Interact with the landing page, click **Login with Wallet**, sign the secure SIWE challenge, and set up your personalized driver profile!
 
----
-
-Built during a hackathon. Contributions, issue tickets, and ideas are heavily welcome!
